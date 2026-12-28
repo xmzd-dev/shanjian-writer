@@ -20,13 +20,13 @@ if (!defined('__TYPECHO_ROOT_DIR__')) {
  *
  * @package 山间写作
  * @author Shanjian
- * @version 1.0.0
- * @link https://github.com/xiaoming1588/shanjian-writer
+ * @version 1.0.1
+ * @link https://github.com/xmzd-dev/shanjian-writer
  */
 class Plugin implements PluginInterface
 {
     public const ACTION = 'shanjian-writer-category';
-    private const VERSION = '1.0.0';
+    private const VERSION = '1.0.1';
 
     public static function activate()
     {

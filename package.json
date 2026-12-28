@@ -1,6 +1,6 @@
 {
   "name": "shanjian-writer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "山间写作 · Typecho Markdown 文章编辑器",
   "scripts": {
     "build": "python build_writer.py",
@@ -33,6 +33,6 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/xiaoming1588/shanjian-writer.git"
+    "url": "git+https://github.com/xmzd-dev/shanjian-writer.git"
   }
 }
