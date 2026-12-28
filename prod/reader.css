@@ -1,0 +1,19 @@
+/* 与山间主题主色联动，保留其他主题的默认颜色。 */
+.sjw-block{--sj-line:var(--line,#82978b55);color:var(--ink,inherit);max-width:100%;border:1px solid var(--sj-line);border-radius:6px;overflow:hidden;background:var(--comment-bg,#8798880e)}
+.sjw-block .sjw-bar{display:flex;align-items:center;gap:6px;padding:5px 10px 5px 16px;border-bottom:1px solid var(--sj-line);font:13px/1.5 var(--font-mono,monospace);color:var(--dim,inherit)}
+.sjw-bar span{margin-right:auto;color:var(--hi,inherit);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sjw-block .sjw-bar button,body .body .sjw-block .sjw-bar .copy-code{display:inline-flex;align-items:center;justify-content:center;position:static;opacity:1;background:none;color:inherit;border:none;box-shadow:none;padding:4px 7px;min-height:28px;font:inherit;cursor:pointer;white-space:nowrap}
+.sjw-block .sjw-bar button:hover,body .body .sjw-block .sjw-bar .copy-code:hover{color:var(--hi,currentColor);text-decoration:underline}
+body .sjw-block.code-block pre.sjw-pre,body .body .sjw-block.code-block pre.sjw-pre code{display:block;width:100%;box-sizing:border-box;margin:0;padding:15px 17px;border:0;border-radius:0;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;tab-size:4;background:transparent;color:inherit;line-height:1.65;font-family:var(--font-mono,monospace);overflow-x:auto}
+body .sjw-block.code-block pre.sjw-pre{font-size:.88em}
+body .sjw-block.code-block pre.sjw-pre code,body .body .sjw-block.code-block pre.sjw-pre code{font:inherit;white-space:inherit;overflow:visible;background:none;color:inherit;border:0;padding:0;margin:0}
+body .sjw-block.code-block.sjw-flat pre.sjw-pre{white-space:pre}
+.body .sjw-card,.sjw-card{display:flex;align-items:center;gap:16px;max-width:100%;padding:14px;margin:1.4em 0;border:1px solid var(--line,#869f9360);background:var(--comment-bg,#87988810);border-radius:7px}
+.sjw-card>div{display:grid;gap:4px;min-width:0;overflow-wrap:anywhere}
+.sjw-card>div :is(span,small){font-size:.82em;line-height:1.6;color:var(--dim,inherit);overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.sjw-card strong{line-height:1.5;color:var(--title,inherit)}
+.sjw-card .sjw-art{width:68px;height:94px;display:grid;place-items:center;position:relative;flex:none;background:var(--line,#87988820);color:var(--hi,inherit);overflow:hidden;border-radius:3px}
+body .sjw-card .sjw-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;padding:0;border:0}
+body .sjw-card .sjw-art img[hidden]{display:none}
+body.is-post .body table:not([class]){display:table;width:100%;table-layout:fixed;overflow-wrap:anywhere}
+body.is-post .body table:not([class]) :is(td,th){white-space:normal;line-height:1.6}

@@ -1,0 +1,16 @@
+
+:is(.sjw-pre,.sj-highlight,#source .cm-content){
+ --kw:#8543ae;--str:#126848;--fn:#185db0;--num:#a34717;--note:#627377;--field:#984362
+}
+:is(html.night,html[data-t]:not([data-t="4"]),.skin[data-skin=ice],.skin[data-skin=jade]) :is(.sjw-pre,.sj-highlight,#source .cm-content){
+ --kw:#d9acff;--str:#9fe2ad;--fn:#8ccaff;--num:#ffc58c;--note:#96aca8;--field:#ffacbb
+}
+html.night .skin[data-skin=paper] .sj-highlight{
+ --kw:#8543ae;--str:#126848;--fn:#185db0;--num:#a34717;--note:#627377;--field:#984362
+}
+:is(.sjw-pre,.sj-highlight,#source .cm-content) :is(.hljs-keyword,.hljs-selector-tag,.hljs-meta,.hljs-doctag,.hljs-literal){color:var(--kw)}
+:is(.sjw-pre,.sj-highlight,#source .cm-content) :is(.hljs-string,.hljs-regexp,.hljs-addition,.hljs-quote){color:var(--str)}
+:is(.sjw-pre,.sj-highlight,#source .cm-content) :is(.hljs-title,.hljs-name,.hljs-built_in,.hljs-type,.hljs-section){color:var(--fn)}
+:is(.sjw-pre,.sj-highlight,#source .cm-content) :is(.hljs-number,.hljs-symbol,.hljs-bullet){color:var(--num)}
+:is(.sjw-pre,.sj-highlight,#source .cm-content) :is(.hljs-comment,.hljs-code){color:var(--note);font-style:italic}
+:is(.sjw-pre,.sj-highlight,#source .cm-content) :is(.hljs-attribute,.hljs-attr,.hljs-deletion,.hljs-variable,.hljs-selector-class,.hljs-property){color:var(--field)}

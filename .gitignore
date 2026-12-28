@@ -1,0 +1,17 @@
+/dist/
+/node_modules/
+/prod/build.json
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.local
+.env*
+*.log
+/ShanjianWriter/Assets.php
+/ShanjianWriter/reader.css
+/ShanjianWriter/reader.js
+/ShanjianWriter/writer.css
+/ShanjianWriter/writer.js
+/ShanjianWriter/LICENSES.txt
